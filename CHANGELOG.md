@@ -1,0 +1,281 @@
+# Changelog
+
+Each pack is released on its own, tagged `<folder>-v<version>`. The release notes are the pack's section below.
+
+## esxi9 1.0.0
+
+First version: 134 tests for the CIS VMware ESXi 9.0 Benchmark v1.0.0, 103 checked through PowerCLI and 31 as guided manual reviews. The read-only vSphere role runs 118 of them; 16 (tagged `Extended`) need `Global.Settings`, or the Administrator role for 3.22 and 3.23.
+
+- **MP.CISESXI9.1.1** Host hardware must have auditable, authentic, and up to date system & device firmware (manual review)
+- **MP.CISESXI9.1.2** Host hardware must enable UEFI Secure Boot (manual review)
+- **MP.CISESXI9.1.3** Host hardware must enable Intel TXT, if available
+- **MP.CISESXI9.1.4** Host hardware must enable and configure a TPM 2.0
+- **MP.CISESXI9.1.5** Host integrated hardware management controller must be secure (manual review)
+- **MP.CISESXI9.1.6** Host integrated hardware management controller must enable time synchronization (manual review)
+- **MP.CISESXI9.1.7** Host integrated hardware management controller must enable remote logging of events (manual review)
+- **MP.CISESXI9.1.8** Host integrated hardware management controller must secure authentication (manual review)
+- **MP.CISESXI9.1.9** Host hardware must enable AMD SEV-ES, if available (manual review)
+- **MP.CISESXI9.1.10** Host hardware must enable Intel SGX, if available (manual review)
+- **MP.CISESXI9.1.11** Host hardware must secure unused external hardware ports (manual review)
+- **MP.CISESXI9.1.12** Host integrated hardware management controller must deactivate internal networking
+- **MP.CISESXI9.2.1** Host must run software that has not reached End of General Support status (manual review)
+- **MP.CISESXI9.2.2** Host must have all software updates installed (manual review)
+- **MP.CISESXI9.2.3** Host must enable Secure Boot enforcement
+- **MP.CISESXI9.2.4** Host image profile acceptance level must be PartnerSupported or higher
+- **MP.CISESXI9.2.5** Host must only run binaries delivered via signed VIB
+- **MP.CISESXI9.2.6** Host must have reliable time synchronization sources
+- **MP.CISESXI9.2.7** Host must have time synchronization services enabled and running
+- **MP.CISESXI9.2.8** Host must require TPM-based configuration encryption
+- **MP.CISESXI9.2.9** Host must not suppress warnings about unmitigated hyperthreading vulnerabilities
+- **MP.CISESXI9.2.10** Host must restrict inter-VM transparent page sharing
+- **MP.CISESXI9.2.11** Host must use sufficient entropy for cryptographic operations
+- **MP.CISESXI9.2.12** Host must enable volatile key destruction
+- **MP.CISESXI9.3.1** Host should deactivate SSH
+- **MP.CISESXI9.3.2** Host must deactivate the ESXi shell
+- **MP.CISESXI9.3.3** Host must deactivate the ESXi Managed Object Browser (MOB)
+- **MP.CISESXI9.3.4** Host must deactivate SLP
+- **MP.CISESXI9.3.5** Host must deactivate CIM
+- **MP.CISESXI9.3.6** Host should deactivate SNMP
+- **MP.CISESXI9.3.7** Host must automatically terminate idle DCUI sessions
+- **MP.CISESXI9.3.8** Host must automatically terminate idle shells
+- **MP.CISESXI9.3.9** Host must automatically deactivate shell services
+- **MP.CISESXI9.3.10** Host must not suppress warnings that the shell is enabled
+- **MP.CISESXI9.3.11** Host must enforce password complexity
+- **MP.CISESXI9.3.12** Host must lock an account after a specified number of failed login attempts
+- **MP.CISESXI9.3.13** Host must unlock accounts after a specified timeout period
+- **MP.CISESXI9.3.14** Host must configure the password history setting to restrict the reuse of passwords
+- **MP.CISESXI9.3.15** Host must be configured with an appropriate maximum password age
+- **MP.CISESXI9.3.16** Host must configure a session timeout for the API
+- **MP.CISESXI9.3.17** Host must automatically terminate idle host client sessions
+- **MP.CISESXI9.3.18** Host must have an accurate DCUI.Access list
+- **MP.CISESXI9.3.19** Host must have an accurate Exception Users list
+- **MP.CISESXI9.3.20** Host must enable lockdown mode
+- **MP.CISESXI9.3.21** Host should enable strict lockdown mode
+- **MP.CISESXI9.3.22** Host must deny shell access for the dcui account
+- **MP.CISESXI9.3.23** Host must deny shell access for the vpxuser account
+- **MP.CISESXI9.3.24** Host must display a login banner for the DCUI and Host Client
+- **MP.CISESXI9.3.25** Host must display a login banner for SSH connections
+- **MP.CISESXI9.3.26** Host must enable the highest version of TLS supported
+- **MP.CISESXI9.4.1** Host must configure a persistent log location for all locally stored system logs
+- **MP.CISESXI9.4.2** Host must transmit system logs to a remote log collector
+- **MP.CISESXI9.4.3** Host must log sufficient information for events (manual review)
+- **MP.CISESXI9.4.4** Host must set the logging informational level to info
+- **MP.CISESXI9.4.5** Host must deactivate log filtering
+- **MP.CISESXI9.4.6** Host must enable audit record logging
+- **MP.CISESXI9.4.7** Host must configure a persistent log location for all locally stored audit records
+- **MP.CISESXI9.4.8** Host must store one week of audit records
+- **MP.CISESXI9.4.9** Host must transmit audit records to a remote log collector
+- **MP.CISESXI9.4.10** Host must verify certificates for TLS remote logging endpoints
+- **MP.CISESXI9.4.11** Host must use strict x509 verification for TLS-enabled remote logging endpoints
+- **MP.CISESXI9.5.1** Host firewall must only allow traffic from authorized networks
+- **MP.CISESXI9.5.2** Host must block network traffic by default
+- **MP.CISESXI9.5.3** Host must restrict use of the dvFilter network API
+- **MP.CISESXI9.5.4** Host must filter Bridge Protocol Data Unit (BPDU) packets
+- **MP.CISESXI9.5.5** Host should deactivate virtual hardware management network interfaces (manual review)
+- **MP.CISESXI9.5.6** Host should reject forged transmits on standard virtual switches and port groups
+- **MP.CISESXI9.5.7** Host should reject MAC address changes on standard virtual switches and port groups
+- **MP.CISESXI9.5.8** Host should reject promiscuous mode requests on standard virtual switches and port groups
+- **MP.CISESXI9.5.9** Host must restrict access to a default or native VLAN on standard virtual switches
+- **MP.CISESXI9.5.10** Host must restrict the use of Virtual Guest Tagging (VGT) on standard virtual switches
+- **MP.CISESXI9.5.11** Host must isolate management communications (manual review)
+- **MP.CISESXI9.6.1.1** Host CIM services, if enabled, must limit access (manual review)
+- **MP.CISESXI9.6.2.1** Host must isolate storage communications (manual review)
+- **MP.CISESXI9.6.2.2** Host must ensure all datastores have unique names
+- **MP.CISESXI9.6.3.1** Host iSCSI client, if enabled, must employ bidirectional/mutual CHAP authentication
+- **MP.CISESXI9.6.3.2** Host iSCSI client, if enabled, must employ unique CHAP authentication secrets (manual review)
+- **MP.CISESXI9.6.4.1** Host SNMP services, if enabled, must limit access (manual review)
+- **MP.CISESXI9.6.5.1** Host SSH daemon, if enabled, must use FIPS 140-2/140-3 validated ciphers
+- **MP.CISESXI9.6.5.2** Host SSH daemon, if enabled, must use FIPS 140-2/140-3 validated cryptographic modules
+- **MP.CISESXI9.6.5.3** Host SSH daemon, if enabled, must not allow use of gateway ports
+- **MP.CISESXI9.6.5.4** Host SSH daemon, if enabled, must not allow host-based authentication
+- **MP.CISESXI9.6.5.5** Host SSH daemon, if enabled, must set a timeout count on idle sessions
+- **MP.CISESXI9.6.5.6** Host SSH daemon, if enabled, must set a timeout interval on idle sessions
+- **MP.CISESXI9.6.5.7** Host SSH daemon, if enabled, must display the system login banner before granting access
+- **MP.CISESXI9.6.5.8** Host SSH daemon, if enabled, must ignore .rhosts files
+- **MP.CISESXI9.6.5.9** Host SSH daemon, if enabled, must disable stream local forwarding
+- **MP.CISESXI9.6.5.10** Host SSH daemon, if enabled, must disable TCP forwarding
+- **MP.CISESXI9.6.5.11** Host SSH daemon, if enabled, must not permit tunnels
+- **MP.CISESXI9.6.5.12** Host SSH daemon, if enabled, must not permit user environment settings
+- **MP.CISESXI9.7.1** Virtual machines must enable Secure Boot
+- **MP.CISESXI9.7.2** Virtual machines must require encryption for vMotion
+- **MP.CISESXI9.7.3** Virtual machines must require encryption for Fault Tolerance
+- **MP.CISESXI9.7.4** Virtual machines should deactivate 3D graphics features when not required
+- **MP.CISESXI9.7.5** Virtual machines must be configured to lock when the last console connection is closed
+- **MP.CISESXI9.7.6** Virtual machines must limit console sharing.
+- **MP.CISESXI9.7.7** Virtual machines must limit PCI/PCIe device passthrough functionality
+- **MP.CISESXI9.7.8** Ensure unauthorized modification and disconnection of devices is disabled
+- **MP.CISESXI9.7.9** Virtual machines must prevent unauthorized connection of devices
+- **MP.CISESXI9.7.10** Virtual machines must remove unnecessary audio devices
+- **MP.CISESXI9.7.11** Virtual machines must remove unnecessary AHCI devices
+- **MP.CISESXI9.7.12** Virtual machines must remove unnecessary USB/XHCI devices
+- **MP.CISESXI9.7.13** Virtual machines must remove unnecessary serial port devices
+- **MP.CISESXI9.7.14** Virtual machines must remove unnecessary parallel port devices
+- **MP.CISESXI9.7.15** Virtual machines must remove unnecessary CD/DVD devices
+- **MP.CISESXI9.7.16** Virtual machines must remove unnecessary floppy devices
+- **MP.CISESXI9.7.17** Virtual machines must deactivate console drag and drop operations
+- **MP.CISESXI9.7.18** Virtual machines must deactivate console copy operations
+- **MP.CISESXI9.7.19** Virtual machines must deactivate console paste operations
+- **MP.CISESXI9.7.20** Virtual machines must limit access through the "dvfilter" network API (manual review)
+- **MP.CISESXI9.7.21** Virtual machines must deactivate virtual disk shrinking operations
+- **MP.CISESXI9.7.22** Virtual machines must deactivate virtual disk wiping operations
+- **MP.CISESXI9.7.23** Virtual machines must restrict sharing of memory pages with other VMs
+- **MP.CISESXI9.7.24** Virtual machines must not be able to obtain host information from the hypervisor
+- **MP.CISESXI9.7.25** Virtual machines must enable diagnostic logging
+- **MP.CISESXI9.7.26** Virtual machines must limit the number of retained diagnostic logs
+- **MP.CISESXI9.7.27** Virtual machines must limit the size of diagnostic logs
+- **MP.CISESXI9.7.28** Virtual machines must limit informational messages from the virtual machine to the VMX file
+- **MP.CISESXI9.7.29** Virtual machines should have virtual machine hardware version 19 or newer
+- **MP.CISESXI9.8.1** VMware Tools must be a version that has not reached End of General Support status
+- **MP.CISESXI9.8.2** VMware Tools must have all software updates installed
+- **MP.CISESXI9.8.3** VMware Tools should configure automatic upgrades as appropriate for the environment
+- **MP.CISESXI9.8.4** VMware Tools on deployed virtual machines must prevent being recustomized (manual review)
+- **MP.CISESXI9.8.5** VMware Tools must limit the automatic addition of features (manual review)
+- **MP.CISESXI9.8.6** VMware Tools must limit the automatic removal of features (manual review)
+- **MP.CISESXI9.8.7** VMware Tools must deactivate GlobalConf unless required (manual review)
+- **MP.CISESXI9.8.8** VMware Tools must deactivate ContainerInfo unless required (manual review)
+- **MP.CISESXI9.8.9** VMware Tools must deactivate Appinfo information gathering unless required (manual review)
+- **MP.CISESXI9.8.10** VMware Tools must deactivate Guest Store Upgrade operations unless required (manual review)
+- **MP.CISESXI9.8.11** VMware Tools must deactivate Service Discovery unless required (manual review)
+- **MP.CISESXI9.8.12** VMware Tools must limit the use of MSI transforms when reconfiguring VMware Tools (manual review)
+- **MP.CISESXI9.8.13** VMware Tools must enable VMware Tools logging (manual review)
+- **MP.CISESXI9.8.14** VMware Tools must send VMware Tools logs to the system log service (manual review)
+- **MP.CISESXI9.8.15** VMware Tools must deactivate Guest Operations unless required (manual review)
+
+## esxi8 1.0.0
+
+First version: 134 tests for the CIS VMware ESXi 8.0 Benchmark v1.4.0, 103 checked through PowerCLI and 31 as guided manual reviews. The read-only vSphere role runs 118 of them; 16 (tagged `Extended`) need `Global.Settings`, or the Administrator role for 3.22 and 3.23.
+
+- **MP.CISESXI8.1.1** Host hardware must have auditable, authentic, and up to date system & device firmware (manual review)
+- **MP.CISESXI8.1.2** Host hardware must enable UEFI Secure Boot (manual review)
+- **MP.CISESXI8.1.3** Host hardware must enable Intel TXT, if available
+- **MP.CISESXI8.1.4** Host hardware must enable and configure a TPM 2.0
+- **MP.CISESXI8.1.5** Host integrated hardware management controller must be secure (manual review)
+- **MP.CISESXI8.1.6** Host integrated hardware management controller must enable time synchronization (manual review)
+- **MP.CISESXI8.1.7** Host integrated hardware management controller must enable remote logging of events (manual review)
+- **MP.CISESXI8.1.8** Host integrated hardware management controller must secure authentication (manual review)
+- **MP.CISESXI8.1.9** Host hardware must enable AMD SEV-ES, if available (manual review)
+- **MP.CISESXI8.1.10** Host hardware must enable Intel SGX, if available (manual review)
+- **MP.CISESXI8.1.11** Host hardware must secure unused external hardware ports (manual review)
+- **MP.CISESXI8.1.12** Host integrated hardware management controller must deactivate internal networking
+- **MP.CISESXI8.2.1** Host must run software that has not reached End of General Support status (manual review)
+- **MP.CISESXI8.2.2** Host must have all software updates installed (manual review)
+- **MP.CISESXI8.2.3** Host must enable Secure Boot enforcement
+- **MP.CISESXI8.2.4** Host image profile acceptance level must be PartnerSupported or higher
+- **MP.CISESXI8.2.5** Host must only run binaries delivered via signed VIB
+- **MP.CISESXI8.2.6** Host must have reliable time synchronization sources
+- **MP.CISESXI8.2.7** Host must have time synchronization services enabled and running
+- **MP.CISESXI8.2.8** Host must require TPM-based configuration encryption
+- **MP.CISESXI8.2.9** Host must not suppress warnings about unmitigated hyperthreading vulnerabilities
+- **MP.CISESXI8.2.10** Host must restrict inter-VM transparent page sharing
+- **MP.CISESXI8.2.11** Host must use sufficient entropy for cryptographic operations
+- **MP.CISESXI8.2.12** Host must enable volatile key destruction
+- **MP.CISESXI8.3.1** Host should deactivate SSH
+- **MP.CISESXI8.3.2** Host must deactivate the ESXi shell
+- **MP.CISESXI8.3.3** Host must deactivate the ESXi Managed Object Browser (MOB)
+- **MP.CISESXI8.3.4** Host must deactivate SLP
+- **MP.CISESXI8.3.5** Host must deactivate CIM
+- **MP.CISESXI8.3.6** Host should deactivate SNMP
+- **MP.CISESXI8.3.7** Host must automatically terminate idle DCUI sessions
+- **MP.CISESXI8.3.8** Host must automatically terminate idle shells
+- **MP.CISESXI8.3.9** Host must automatically deactivate shell services
+- **MP.CISESXI8.3.10** Host must not suppress warnings that the shell is enabled
+- **MP.CISESXI8.3.11** Host must enforce password complexity
+- **MP.CISESXI8.3.12** Host must lock an account after a specified number of failed login attempts
+- **MP.CISESXI8.3.13** Host must unlock accounts after a specified timeout period
+- **MP.CISESXI8.3.14** Host must configure the password history setting to restrict the reuse of passwords
+- **MP.CISESXI8.3.15** Host must be configured with an appropriate maximum password age
+- **MP.CISESXI8.3.16** Host must configure a session timeout for the API
+- **MP.CISESXI8.3.17** Host must automatically terminate idle host client sessions
+- **MP.CISESXI8.3.18** Host must have an accurate DCUI.Access list
+- **MP.CISESXI8.3.19** Host must have an accurate Exception Users list
+- **MP.CISESXI8.3.20** Host must enable lockdown mode
+- **MP.CISESXI8.3.21** Host should enable strict lockdown mode
+- **MP.CISESXI8.3.22** Host must deny shell access for the dcui account
+- **MP.CISESXI8.3.23** Host must deny shell access for the vpxuser account
+- **MP.CISESXI8.3.24** Host must display a login banner for the DCUI and Host Client
+- **MP.CISESXI8.3.25** Host must display a login banner for SSH connections
+- **MP.CISESXI8.3.26** Host must enable the highest version of TLS supported
+- **MP.CISESXI8.4.1** Host must configure a persistent log location for all locally stored system logs
+- **MP.CISESXI8.4.2** Host must transmit system logs to a remote log collector
+- **MP.CISESXI8.4.3** Host must log sufficient information for events (manual review)
+- **MP.CISESXI8.4.4** Host must set the logging informational level to info
+- **MP.CISESXI8.4.5** Host must deactivate log filtering
+- **MP.CISESXI8.4.6** Host must enable audit record logging
+- **MP.CISESXI8.4.7** Host must configure a persistent log location for all locally stored audit records
+- **MP.CISESXI8.4.8** Host must store one week of audit records
+- **MP.CISESXI8.4.9** Host must transmit audit records to a remote log collector
+- **MP.CISESXI8.4.10** Host must verify certificates for TLS remote logging endpoints
+- **MP.CISESXI8.4.11** Host must use strict x509 verification for TLS-enabled remote logging endpoints
+- **MP.CISESXI8.5.1** Host firewall must only allow traffic from authorized networks
+- **MP.CISESXI8.5.2** Host must block network traffic by default
+- **MP.CISESXI8.5.3** Host must restrict use of the dvFilter network API
+- **MP.CISESXI8.5.4** Host must filter Bridge Protocol Data Unit (BPDU) packets
+- **MP.CISESXI8.5.5** Host should deactivate virtual hardware management network interfaces (manual review)
+- **MP.CISESXI8.5.6** Host should reject forged transmits on standard virtual switches and port groups
+- **MP.CISESXI8.5.7** Host should reject MAC address changes on standard virtual switches and port groups
+- **MP.CISESXI8.5.8** Host should reject promiscuous mode requests on standard virtual switches and port groups
+- **MP.CISESXI8.5.9** Host must restrict access to a default or native VLAN on standard virtual switches
+- **MP.CISESXI8.5.10** Host must restrict the use of Virtual Guest Tagging (VGT) on standard virtual switches
+- **MP.CISESXI8.5.11** Host must isolate management communications (manual review)
+- **MP.CISESXI8.6.1.1** Host CIM services, if enabled, must limit access (manual review)
+- **MP.CISESXI8.6.2.1** Host must isolate storage communications (manual review)
+- **MP.CISESXI8.6.2.2** Host must ensure all datastores have unique names
+- **MP.CISESXI8.6.3.1** Host iSCSI client, if enabled, must employ bidirectional/mutual CHAP authentication
+- **MP.CISESXI8.6.3.2** Host iSCSI client, if enabled, must employ unique CHAP authentication secrets (manual review)
+- **MP.CISESXI8.6.4.1** Host SNMP services, if enabled, must limit access (manual review)
+- **MP.CISESXI8.6.5.1** Host SSH daemon, if enabled, must use FIPS 140-2/140-3 validated ciphers
+- **MP.CISESXI8.6.5.2** Host SSH daemon, if enabled, must use FIPS 140-2/140-3 validated cryptographic modules
+- **MP.CISESXI8.6.5.3** Host SSH daemon, if enabled, must not allow use of gateway ports
+- **MP.CISESXI8.6.5.4** Host SSH daemon, if enabled, must not allow host-based authentication
+- **MP.CISESXI8.6.5.5** Host SSH daemon, if enabled, must set a timeout count on idle sessions
+- **MP.CISESXI8.6.5.6** Host SSH daemon, if enabled, must set a timeout interval on idle sessions
+- **MP.CISESXI8.6.5.7** Host SSH daemon, if enabled, must display the system login banner before granting access
+- **MP.CISESXI8.6.5.8** Host SSH daemon, if enabled, must ignore .rhosts files
+- **MP.CISESXI8.6.5.9** Host SSH daemon, if enabled, must disable stream local forwarding
+- **MP.CISESXI8.6.5.10** Host SSH daemon, if enabled, must disable TCP forwarding
+- **MP.CISESXI8.6.5.11** Host SSH daemon, if enabled, must not permit tunnels
+- **MP.CISESXI8.6.5.12** Host SSH daemon, if enabled, must not permit user environment settings
+- **MP.CISESXI8.7.1** Virtual machines must enable Secure Boot
+- **MP.CISESXI8.7.2** Virtual machines must require encryption for vMotion
+- **MP.CISESXI8.7.3** Virtual machines must require encryption for Fault Tolerance
+- **MP.CISESXI8.7.4** Virtual machines should deactivate 3D graphics features when not required
+- **MP.CISESXI8.7.5** Virtual machines must be configured to lock when the last console connection is closed
+- **MP.CISESXI8.7.6** Virtual machines must limit console sharing.
+- **MP.CISESXI8.7.7** Virtual machines must limit PCI/PCIe device passthrough functionality
+- **MP.CISESXI8.7.8** Ensure unauthorized modification and disconnection of devices is disabled
+- **MP.CISESXI8.7.9** Virtual machines must prevent unauthorized connection of devices
+- **MP.CISESXI8.7.10** Virtual machines must remove unnecessary audio devices
+- **MP.CISESXI8.7.11** Virtual machines must remove unnecessary AHCI devices
+- **MP.CISESXI8.7.12** Virtual machines must remove unnecessary USB/XHCI devices
+- **MP.CISESXI8.7.13** Virtual machines must remove unnecessary serial port devices
+- **MP.CISESXI8.7.14** Virtual machines must remove unnecessary parallel port devices
+- **MP.CISESXI8.7.15** Virtual machines must remove unnecessary CD/DVD devices
+- **MP.CISESXI8.7.16** Virtual machines must remove unnecessary floppy devices
+- **MP.CISESXI8.7.17** Virtual machines must deactivate console drag and drop operations
+- **MP.CISESXI8.7.18** Virtual machines must deactivate console copy operations
+- **MP.CISESXI8.7.19** Virtual machines must deactivate console paste operations
+- **MP.CISESXI8.7.20** Virtual machines must limit access through the "dvfilter" network API (manual review)
+- **MP.CISESXI8.7.21** Virtual machines must deactivate virtual disk shrinking operations
+- **MP.CISESXI8.7.22** Virtual machines must deactivate virtual disk wiping operations
+- **MP.CISESXI8.7.23** Virtual machines must restrict sharing of memory pages with other VMs
+- **MP.CISESXI8.7.24** Virtual machines must not be able to obtain host information from the hypervisor
+- **MP.CISESXI8.7.25** Virtual machines must enable diagnostic logging
+- **MP.CISESXI8.7.26** Virtual machines must limit the number of retained diagnostic logs
+- **MP.CISESXI8.7.27** Virtual machines must limit the size of diagnostic logs
+- **MP.CISESXI8.7.28** Virtual machines must limit informational messages from the virtual machine to the VMX file
+- **MP.CISESXI8.7.29** Virtual machines should have virtual machine hardware version 19 or newer
+- **MP.CISESXI8.8.1** VMware Tools must be a version that has not reached End of General Support status
+- **MP.CISESXI8.8.2** VMware Tools must have all software updates installed
+- **MP.CISESXI8.8.3** VMware Tools should configure automatic upgrades as appropriate for the environment
+- **MP.CISESXI8.8.4** VMware Tools on deployed virtual machines must prevent being recustomized (manual review)
+- **MP.CISESXI8.8.5** VMware Tools must limit the automatic addition of features (manual review)
+- **MP.CISESXI8.8.6** VMware Tools must limit the automatic removal of features (manual review)
+- **MP.CISESXI8.8.7** VMware Tools must deactivate GlobalConf unless required (manual review)
+- **MP.CISESXI8.8.8** VMware Tools must deactivate ContainerInfo unless required (manual review)
+- **MP.CISESXI8.8.9** VMware Tools must deactivate Appinfo information gathering unless required (manual review)
+- **MP.CISESXI8.8.10** VMware Tools must deactivate Guest Store Upgrade operations unless required (manual review)
+- **MP.CISESXI8.8.11** VMware Tools must deactivate Service Discovery unless required (manual review)
+- **MP.CISESXI8.8.12** VMware Tools must limit the use of MSI transforms when reconfiguring VMware Tools (manual review)
+- **MP.CISESXI8.8.13** VMware Tools must enable VMware Tools logging (manual review)
+- **MP.CISESXI8.8.14** VMware Tools must send VMware Tools logs to the system log service (manual review)
+- **MP.CISESXI8.8.15** VMware Tools must deactivate Guest Operations unless required (manual review)

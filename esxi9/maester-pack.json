@@ -1,0 +1,97 @@
+{
+  "$schema": "https://maester.dev/schemas/maester-pack-1.0.json",
+  "Id": "mynster9361.cis-esxi9",
+  "Guid": "73388c6c-1620-5e33-9bc8-d45ee4c83848",
+  "Name": "CIS VMware ESXi 9.0 Benchmark v1.0.0",
+  "Description": "Checks VMware ESXi 9.0 hosts and their virtual machines against the 134 recommendations of the CIS VMware ESXi 9.0 Benchmark v1.0.0, through vCenter Server or the host with PowerCLI. Read-only.",
+  "Version": "1.0.0",
+  "Publisher": "mynster9361",
+  "License": "MIT",
+  "Homepage": "https://github.com/mynster9361/maester-pack-vmware/tree/main/esxi9",
+  "Support": "https://github.com/mynster9361/maester-pack-vmware/issues",
+  "SecurityContact": "https://github.com/mynster9361/maester-pack-vmware/security/advisories/new",
+  "RequiresMaester": ">=3.0",
+  "Code": "CISESXI9",
+  "Suites": [
+    "tests"
+  ],
+  "Helpers": [
+    "helpers"
+  ],
+  "Connectors": [
+    {
+      "Service": "CISESXI9.vSphere",
+      "DisplayName": "VMware vSphere (vCenter Server or ESXi 9.0)",
+      "File": "connector/Connect-CisEsxi9VSphere.ps1",
+      "Connect": "Connect-CisEsxi9VSphere",
+      "Test": "Test-CisEsxi9VSphere",
+      "Disconnect": "Disconnect-CisEsxi9VSphere",
+      "Permissions": {
+        "Role": "Read-only (System.Anonymous, System.View, System.Read) on the vCenter Server root folder or the host, propagated. 16 tests tagged Extended also need Global.Settings (Administrator for 3.22 and 3.23).",
+        "Scopes": [
+          "System.Anonymous",
+          "System.View",
+          "System.Read"
+        ]
+      }
+    }
+  ],
+  "Uses": {
+    "Services": [
+      "CISESXI9.vSphere"
+    ],
+    "GraphScopes": [],
+    "Network": [],
+    "Modules": []
+  },
+  "Settings": {
+    "CISESXI9.HostFilter": {
+      "Type": "string[]",
+      "Default": [
+        "*"
+      ],
+      "Description": "Names of the ESXi hosts to check, with wildcards. All connected hosts by default."
+    },
+    "CISESXI9.VmFilter": {
+      "Type": "string[]",
+      "Default": [
+        "*"
+      ],
+      "Description": "Names of the virtual machines to check, with wildcards. All VMs (not templates) by default."
+    },
+    "CISESXI9.NtpServers": {
+      "Type": "string[]",
+      "Default": [],
+      "Description": "Approved NTP servers (2.6). Empty: any configured NTP server is accepted."
+    },
+    "CISESXI9.SyslogHosts": {
+      "Type": "string[]",
+      "Default": [],
+      "Description": "Approved remote log collectors as in Syslog.global.logHost (4.2). Empty: any collector is accepted."
+    },
+    "CISESXI9.DcuiAccess": {
+      "Type": "string[]",
+      "Default": [
+        "root"
+      ],
+      "Description": "Users allowed in DCUI.Access (3.18)."
+    },
+    "CISESXI9.ExceptionUsers": {
+      "Type": "string[]",
+      "Default": [],
+      "Description": "Approved lockdown mode exception users (3.19)."
+    },
+    "CISESXI9.MinimumBuild": {
+      "Type": "int",
+      "Default": 0,
+      "Description": "Lowest ESXi build of your patch baseline (2.2). 0: list builds for a manual review."
+    }
+  },
+  "Categories": [
+    "VMware",
+    "CIS benchmark",
+    "Infrastructure"
+  ],
+  "Guide": "maester-pack.guide.json",
+  "Banner": "assets/banner.png"
+}

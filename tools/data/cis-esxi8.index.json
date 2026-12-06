@@ -1,0 +1,1734 @@
+[
+  {
+    "Number": "1.1",
+    "Title": "Host hardware must have auditable, authentic, and up to date system & device firmware",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 19,
+    "References": []
+  },
+  {
+    "Number": "1.2",
+    "Title": "Host hardware must enable UEFI Secure Boot",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 22,
+    "References": [
+      "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-security/securing-esxi-hosts/uefi-secure-boot-for-esxi-hosts.html?utm_source=chatgpt.com",
+      "https://knowledge.broadcom.com/external/article/434297",
+      "https://knowledge.broadcom.com/external/article?articleNumber=393506"
+    ]
+  },
+  {
+    "Number": "1.3",
+    "Title": "Host hardware must enable Intel TXT, if available",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 24,
+    "References": []
+  },
+  {
+    "Number": "1.4",
+    "Title": "Host hardware must enable and configure a TPM 2.0",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 26,
+    "References": [
+      "https://knowledge.broadcom.com/external/article?articleNumber=393506",
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "1.5",
+    "Title": "Host integrated hardware management controller must be secure",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 28,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/424026/security-hardening-for-esxi-and-vcenter.html?utm_source=chatgpt.com"
+    ]
+  },
+  {
+    "Number": "1.6",
+    "Title": "Host integrated hardware management controller must enable time synchronization",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 30,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/317537/configuring-network-time-protocol-ntp-on.html"
+    ]
+  },
+  {
+    "Number": "1.7",
+    "Title": "Host integrated hardware management controller must enable remote logging of events",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 32,
+    "References": []
+  },
+  {
+    "Number": "1.8",
+    "Title": "Host integrated hardware management controller must secure authentication",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 34,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/433220/changing-the-bmc-login-password-from-an.html"
+    ]
+  },
+  {
+    "Number": "1.9",
+    "Title": "Host hardware must enable AMD SEV-ES, if available",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 36,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-FB511CBA-4B89-469F-9799-D1347E1F2B0A.html?hWord=N4IghgNiBcIM4FMBuBaBcQF8g",
+      "https://knowledge.broadcom.com/external/article/323299/enabling-evc-on-a-host-with-an-evc-suppo.html"
+    ]
+  },
+  {
+    "Number": "1.10",
+    "Title": "Host hardware must enable Intel SGX, if available",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 38,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-72D1F8FA-391C-41E2-83E0-32C5B062145D.html?hWord=N4IghgNiBcIJIDsAuBTCACAygcQBogF8g"
+    ]
+  },
+  {
+    "Number": "1.11",
+    "Title": "Host hardware must secure unused external hardware ports",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 40,
+    "References": [
+      "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-security/securing-esxi-hosts/general-security-recommendations/pci-pcie-devices-and-esxi.html",
+      "https://knowledge.broadcom.com/external/article/323377/configuring-usb-hidccid-passthrough-to-e.html"
+    ]
+  },
+  {
+    "Number": "1.12",
+    "Title": "Host integrated hardware management controller must deactivate internal networking",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 42,
+    "References": []
+  },
+  {
+    "Number": "2.1",
+    "Title": "Host must run software that has not reached End of General Support status",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 45,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/322186",
+      "https://knowledge.broadcom.com/external/article/308161"
+    ]
+  },
+  {
+    "Number": "2.2",
+    "Title": "Host must have all software updates installed",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 47,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-lifecycle-manager/GUID-74295A37-E8BB-4EB9-BFBA-47B78F0C570D.html",
+      "https://kb.vmware.com/s/article/52477"
+    ]
+  },
+  {
+    "Number": "2.3",
+    "Title": "Host must enable Secure Boot enforcement",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 49,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/",
+      "https://knowledge.broadcom.com/external/article/434297"
+    ]
+  },
+  {
+    "Number": "2.4",
+    "Title": "Host image profile acceptance level must be PartnerSupported or higher",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 51,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-751034F3-5337-4DB2-8272-8DAC0980EACA.html?hWord=N4IghgNiBcIApgE4BcB2BTRBlArgBzwHsV0ATEAXyA"
+    ]
+  },
+  {
+    "Number": "2.5",
+    "Title": "Host must only run binaries delivered via signed VIB",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 54,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_software.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "2.6",
+    "Title": "Host must have reliable time synchronization sources",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 56,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-2553C86E-7981-4F79-B9FC-A6CECA52F6CC.html"
+    ]
+  },
+  {
+    "Number": "2.7",
+    "Title": "Host must have time synchronization services enabled and running",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 59,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "2.8",
+    "Title": "Host must require TPM-based configuration encryption",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 61,
+    "References": [
+      "https://knowledge.broadcom.com/external/article?articleNumber=393506",
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "2.9",
+    "Title": "Host must not suppress warnings about unmitigated hyperthreading vulnerabilities",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 63,
+    "References": [
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/set-advancedsetting"
+    ]
+  },
+  {
+    "Number": "2.10",
+    "Title": "Host must restrict inter-VM transparent page sharing",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 65,
+    "References": [
+      "https://kb.vmware.com/s/article/2097593",
+      "https://blogs.vmware.com/vsphere/2015/01/assess-the-performance-impact-of-the-security-change-in-transparent-page-sharing-behaviour.html"
+    ]
+  },
+  {
+    "Number": "2.11",
+    "Title": "Host must use sufficient entropy for cryptographic operations",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 67,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "2.12",
+    "Title": "Host must enable volatile key destruction",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 69,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/"
+    ]
+  },
+  {
+    "Number": "3.1",
+    "Title": "Host should deactivate SSH",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 72,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-12E27BF3-3769-4665-8769-DA76C2BC9FFE.html"
+    ]
+  },
+  {
+    "Number": "3.2",
+    "Title": "Host must deactivate the ESXi shell",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 74,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-B5144CE9-F8BB-494D-8F5D-0D5621D65DAE.html",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-DFA67697-232E-4F7D-860F-96C0819570A8.html?hWord=N4IghgNiBcIKIDswCMIFMAEBBAxjtAzgRgC4D2pAFpnAMoAaAlhrdRFAL5A"
+    ]
+  },
+  {
+    "Number": "3.3",
+    "Title": "Host must deactivate the ESXi Managed Object Browser (MOB)",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 76,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-0EF83EA7-277C-400B-B697-04BDC9173EA3.html"
+    ]
+  },
+  {
+    "Number": "3.4",
+    "Title": "Host must deactivate SLP",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 78,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/435932",
+      "https://knowledge.broadcom.com/external/article/313159"
+    ]
+  },
+  {
+    "Number": "3.5",
+    "Title": "Host must deactivate CIM",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 80,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/313159",
+      "https://knowledge.broadcom.com/external/article/396097"
+    ]
+  },
+  {
+    "Number": "3.6",
+    "Title": "Host should deactivate SNMP",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 82,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-4309DE28-AFB6-4B2D-A8EA-A38D36A8C6E6.html?hWord=N4IghgNiBcIM4DsC2AHEBfIA",
+      "https://knowledge.broadcom.com/external/article/432921",
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "3.7",
+    "Title": "Host must automatically terminate idle DCUI sessions",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 84,
+    "References": []
+  },
+  {
+    "Number": "3.8",
+    "Title": "Host must automatically terminate idle shells",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 86,
+    "References": [
+      "http://kb.vmware.com/kb/2004746"
+    ]
+  },
+  {
+    "Number": "3.9",
+    "Title": "Host must automatically deactivate shell services",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 88,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-6E1ECA4D-B617-4D42-B40B-71E4C83DEEFB.html",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-B314F79B-2BDD-4D68-8096-F009B87ACB33.html",
+      "http://kb.vmware.com/kb/2004746",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-94F0C54F-05E3-4E16-8027-0280B9ED1009.html"
+    ]
+  },
+  {
+    "Number": "3.10",
+    "Title": "Host must not suppress warnings that the shell is enabled",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 90,
+    "References": [
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/set-advancedsetting"
+    ]
+  },
+  {
+    "Number": "3.11",
+    "Title": "Host must enforce password complexity",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 92,
+    "References": [
+      "http://www.openwall.com/passwdqc/README.shtml",
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-DC96FFDB-F5F2-43EC-8C73-05ACDAE6BE43.html#GUID-DC96FFDB-F5F2-43EC-8C73-05ACDAE6BE43",
+      "https://www.cisecurity.org/white-papers/cis-password-policy-guide/"
+    ]
+  },
+  {
+    "Number": "3.12",
+    "Title": "Host must lock an account after a specified number of failed login attempts",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 94,
+    "References": [
+      "https://code.vmware.com/apis/196/vsphere#https://vdc-repo.vmware.com/vmwb-repository/dcr-public/6b586ed2-655c-49d9-9029-bc416323cb22/fa0b429a-a695-4c11-b7d2-2cbc284049dc/doc/vim.option.OptionManager.html",
+      "https://www.cisecurity.org/white-papers/cis-password-policy-guide/"
+    ]
+  },
+  {
+    "Number": "3.13",
+    "Title": "Host must unlock accounts after a specified timeout period",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 96,
+    "References": [
+      "https://code.vmware.com/apis/1067/vsphere",
+      "https://www.cisecurity.org/white-papers/cis-password-policy-guide/"
+    ]
+  },
+  {
+    "Number": "3.14",
+    "Title": "Host must configure the password history setting to restrict the reuse of passwords",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 98,
+    "References": [
+      "https://www.cisecurity.org/white-papers/cis-password-policy-guide/",
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-5173D050-40C3-49E3-8A75-4AE4931BC317.html?hWord=N4IghgNiBcIMoFMDGBXATgSwC4E8B0ACmAM7EDuA9mgCYASGxWVOIAvkA"
+    ]
+  },
+  {
+    "Number": "3.15",
+    "Title": "Host must be configured with an appropriate maximum password age",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 100,
+    "References": [
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/set-advancedsetting"
+    ]
+  },
+  {
+    "Number": "3.16",
+    "Title": "Host must configure a session timeout for the API",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 102,
+    "References": [
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/set-advancedsetting"
+    ]
+  },
+  {
+    "Number": "3.17",
+    "Title": "Host must automatically terminate idle host client sessions",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 104,
+    "References": [
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/set-advancedsetting"
+    ]
+  },
+  {
+    "Number": "3.18",
+    "Title": "Host must have an accurate DCUI.Access list",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 106,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-6779F098-48FE-4E22-B116-A8353D19FF56.html"
+    ]
+  },
+  {
+    "Number": "3.19",
+    "Title": "Host must have an accurate Exception Users list",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 108,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-6CD8C2E3-7925-4706-8271-F42F2BCFF95D.html?hWord=N4IghgNiBcIQ9gYwNYBN4HcB2ACAtvKgKYgC+QA"
+    ]
+  },
+  {
+    "Number": "3.20",
+    "Title": "Host must enable lockdown mode",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 110,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-88B24613-E8F9-40D2-B838-225F5FF480FF.html"
+    ]
+  },
+  {
+    "Number": "3.21",
+    "Title": "Host should enable strict lockdown mode",
+    "Assessment": "Automated",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 112,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-88B24613-E8F9-40D2-B838-225F5FF480FF.html"
+    ]
+  },
+  {
+    "Number": "3.22",
+    "Title": "Host must deny shell access for the dcui account",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 114,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "3.23",
+    "Title": "Host must deny shell access for the vpxuser account",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 116,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "3.24",
+    "Title": "Host must display a login banner for the DCUI and Host Client",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 118,
+    "References": []
+  },
+  {
+    "Number": "3.25",
+    "Title": "Host must display a login banner for SSH connections",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 120,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/",
+      "https://knowledge.broadcom.com/external/article/401837"
+    ]
+  },
+  {
+    "Number": "3.26",
+    "Title": "Host must enable the highest version of TLS supported",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 122,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-82028A21-8AB5-4E2E-90B8-A01D1FAD77B1.html?hWord=N4IghgNiBcICYEsDOYBGECmACALhJIAvkA"
+    ]
+  },
+  {
+    "Number": "4.1",
+    "Title": "Host must configure a persistent log location for all locally stored system logs",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 125,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-F35D7005-58EB-48AC-99D5-B9942EB2A8EF.html?hWord=N4IghgNiBcIM4E84QPYHMQF8g",
+      "http://kb.vmware.com/kb/1033696"
+    ]
+  },
+  {
+    "Number": "4.2",
+    "Title": "Host must transmit system logs to a remote log collector",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 128,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-F35D7005-58EB-48AC-99D5-B9942EB2A8EF.html?hWord=N4IghgNiBcIM4E84QPYHMQF8g"
+    ]
+  },
+  {
+    "Number": "4.3",
+    "Title": "Host must log sufficient information for events",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 131,
+    "References": []
+  },
+  {
+    "Number": "4.4",
+    "Title": "Host must set the logging informational level to info",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 133,
+    "References": []
+  },
+  {
+    "Number": "4.5",
+    "Title": "Host must deactivate log filtering",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 135,
+    "References": []
+  },
+  {
+    "Number": "4.6",
+    "Title": "Host must enable audit record logging",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 137,
+    "References": []
+  },
+  {
+    "Number": "4.7",
+    "Title": "Host must configure a persistent log location for all locally stored audit records",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 139,
+    "References": []
+  },
+  {
+    "Number": "4.8",
+    "Title": "Host must store one week of audit records",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 141,
+    "References": []
+  },
+  {
+    "Number": "4.9",
+    "Title": "Host must transmit audit records to a remote log collector",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 143,
+    "References": []
+  },
+  {
+    "Number": "4.10",
+    "Title": "Host must verify certificates for TLS remote logging endpoints",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 145,
+    "References": []
+  },
+  {
+    "Number": "4.11",
+    "Title": "Host must use strict x509 verification for TLS-enabled remote logging endpoints",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 147,
+    "References": []
+  },
+  {
+    "Number": "5.1",
+    "Title": "Host firewall must only allow traffic from authorized networks",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 150,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-8912DD42-C6EA-4299-9B10-5F3AEA52C605.html"
+    ]
+  },
+  {
+    "Number": "5.2",
+    "Title": "Host must block network traffic by default",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 152,
+    "References": []
+  },
+  {
+    "Number": "5.3",
+    "Title": "Host must restrict use of the dvFilter network API",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 154,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/6.7/com.vmware.vsphere.security.doc/GUID-CD0783C9-1734-4B9A-B821-ED17A77B0206.html?hWord=N4IghgNiBcICYDcCWAzJEAuBTATiAvkA"
+    ]
+  },
+  {
+    "Number": "5.4",
+    "Title": "Host must filter Bridge Protocol Data Unit (BPDU) packets",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 156,
+    "References": []
+  },
+  {
+    "Number": "5.5",
+    "Title": "Host should deactivate virtual hardware management network interfaces",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 158,
+    "References": []
+  },
+  {
+    "Number": "5.6",
+    "Title": "Host should reject forged transmits on standard virtual switches and port groups",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 160,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-security/GUID-3507432E-AFEA-4B6B-B404-17A020575358.html#GUID-7DC6486F-5400-44DF-8A62-6273798A2F80"
+    ]
+  },
+  {
+    "Number": "5.7",
+    "Title": "Host should reject MAC address changes on standard virtual switches and port groups",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 162,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.networking.doc/GUID-891147DD-3E2E-45A1-9B50-7717C3443DD7.html"
+    ]
+  },
+  {
+    "Number": "5.8",
+    "Title": "Host should reject promiscuous mode requests on standard virtual switches and port groups",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 164,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.networking.doc/GUID-891147DD-3E2E-45A1-9B50-7717C3443DD7.html"
+    ]
+  },
+  {
+    "Number": "5.9",
+    "Title": "Host must restrict access to a default or native VLAN on standard virtual switches",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 167,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.networking.doc/GUID-3A9D9911-3632-4B81-9D2E-A2F9F2D01180.html"
+    ]
+  },
+  {
+    "Number": "5.10",
+    "Title": "Host must restrict the use of Virtual Guest Tagging (VGT) on standard virtual switches",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 169,
+    "References": [
+      "http://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/12-2/20ew/configuration/guide/config/vlans.html#wp1038758"
+    ]
+  },
+  {
+    "Number": "5.11",
+    "Title": "Host must isolate management communications",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 171,
+    "References": []
+  },
+  {
+    "Number": "6.1.1",
+    "Title": "Host CIM services, if enabled, must limit access",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 174,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-645EBD81-CF86-44D7-BE77-224EF963D145.html"
+    ]
+  },
+  {
+    "Number": "6.2.1",
+    "Title": "Host must isolate storage communications",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 177,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/6.7/com.vmware.vsphere.storage.doc/GUID-6029358F-8EE8-4143-9BB0-16ABB3CA0FE3.html",
+      "https://docs.vmware.com/en/VMware-vSphere/6.7/com.vmware.vsphere.security.doc/GUID-BFE9046A-2278-4026-809A-ED8F9D8FDACE.html",
+      "https://docs.vmware.com/en/VMware-vSphere/6.7/com.vmware.vsphere.storage.doc/GUID-39A4551F-4B03-43A6-BEDF-FAB1528C070D.html"
+    ]
+  },
+  {
+    "Number": "6.2.2",
+    "Title": "Host must ensure all datastores have unique names",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 179,
+    "References": []
+  },
+  {
+    "Number": "6.3.1",
+    "Title": "Host iSCSI client, if enabled, must employ bidirectional/mutual CHAP authentication",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 182,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-AC65D747-728F-4109-96DD-49B433E2F266.html",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-2F1E64DB-20BB-4D18-A083-8E65FE380899.html"
+    ]
+  },
+  {
+    "Number": "6.3.2",
+    "Title": "Host iSCSI client, if enabled, must employ unique CHAP authentication secrets",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 185,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-AC65D747-728F-4109-96DD-49B433E2F266.html",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.storage.doc/GUID-2F1E64DB-20BB-4D18-A083-8E65FE380899.html"
+    ]
+  },
+  {
+    "Number": "6.4.1",
+    "Title": "Host SNMP services, if enabled, must limit access",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 189,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/vsphere-monitoring-performance/GUID-8EF36D7D-59B6-4C74-B1AA-4A9D18AB6250.html"
+    ]
+  },
+  {
+    "Number": "6.5.1",
+    "Title": "Host SSH daemon, if enabled, must use FIPS 140-2/140-3 validated ciphers",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 192,
+    "References": []
+  },
+  {
+    "Number": "6.5.2",
+    "Title": "Host SSH daemon, if enabled, must use FIPS 140-2/140-3 validated cryptographic modules",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 194,
+    "References": []
+  },
+  {
+    "Number": "6.5.3",
+    "Title": "Host SSH daemon, if enabled, must not allow use of gateway ports",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 196,
+    "References": []
+  },
+  {
+    "Number": "6.5.4",
+    "Title": "Host SSH daemon, if enabled, must not allow host-based authentication",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 198,
+    "References": []
+  },
+  {
+    "Number": "6.5.5",
+    "Title": "Host SSH daemon, if enabled, must set a timeout count on idle sessions",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 200,
+    "References": []
+  },
+  {
+    "Number": "6.5.6",
+    "Title": "Host SSH daemon, if enabled, must set a timeout interval on idle sessions",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 202,
+    "References": []
+  },
+  {
+    "Number": "6.5.7",
+    "Title": "Host SSH daemon, if enabled, must display the system login banner before granting access",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 204,
+    "References": []
+  },
+  {
+    "Number": "6.5.8",
+    "Title": "Host SSH daemon, if enabled, must ignore .rhosts files",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 206,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "6.5.9",
+    "Title": "Host SSH daemon, if enabled, must disable stream local forwarding",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 208,
+    "References": []
+  },
+  {
+    "Number": "6.5.10",
+    "Title": "Host SSH daemon, if enabled, must disable TCP forwarding",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 210,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "6.5.11",
+    "Title": "Host SSH daemon, if enabled, must not permit tunnels",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 212,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html",
+      "https://developer.broadcom.com/tools/esxcli/latest/"
+    ]
+  },
+  {
+    "Number": "6.5.12",
+    "Title": "Host SSH daemon, if enabled, must not permit user environment settings",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 214,
+    "References": [
+      "https://developer.broadcom.com/xapis/esxcli-command-reference/latest/namespace/esxcli_system.html"
+    ]
+  },
+  {
+    "Number": "7.1",
+    "Title": "Virtual machines must enable Secure Boot",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 217,
+    "References": []
+  },
+  {
+    "Number": "7.2",
+    "Title": "Virtual machines must require encryption for vMotion",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 219,
+    "References": []
+  },
+  {
+    "Number": "7.3",
+    "Title": "Virtual machines must require encryption for Fault Tolerance",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 221,
+    "References": []
+  },
+  {
+    "Number": "7.4",
+    "Title": "Virtual machines should deactivate 3D graphics features when not required",
+    "Assessment": "Automated",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 223,
+    "References": []
+  },
+  {
+    "Number": "7.5",
+    "Title": "Virtual machines must be configured to lock when the last console connection is closed",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 225,
+    "References": []
+  },
+  {
+    "Number": "7.6",
+    "Title": "Virtual machines must limit console sharing.",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 227,
+    "References": [
+      "http://www.ibenit.com/post/85227299008/security-benchmark-hardening-guide-policies-and-profile",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-27A340F5-DE98-41A8-AC73-01ED4949EEF2.html",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vm_admin.doc/GUID-7FED3B17-E2E9-4360-AAC6-B70F9A9AEB84.html"
+    ]
+  },
+  {
+    "Number": "7.7",
+    "Title": "Virtual machines must limit PCI/PCIe device passthrough functionality",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 229,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/8.0/com.vmware.vsphere.security.doc/GUID-E5CFB1FB-9216-4C1D-B49A-81AAAC414025.html"
+    ]
+  },
+  {
+    "Number": "7.8",
+    "Title": "Ensure unauthorized modification and disconnection of devices is disabled",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 231,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-F88A5FED-552B-44F9-A168-C62D9306DBD6.html"
+    ]
+  },
+  {
+    "Number": "7.9",
+    "Title": "Virtual machines must prevent unauthorized connection of devices",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 233,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-F88A5FED-552B-44F9-A168-C62D9306DBD6.html"
+    ]
+  },
+  {
+    "Number": "7.10",
+    "Title": "Virtual machines must remove unnecessary audio devices",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 235,
+    "References": [
+      "https://knowledge.broadcom.com/external/article?legacyId=2007240",
+      "https://knowledge.broadcom.com/external/article/315390"
+    ]
+  },
+  {
+    "Number": "7.11",
+    "Title": "Virtual machines must remove unnecessary AHCI devices",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 237,
+    "References": [
+      "https://knowledge.broadcom.com/external/article?legacyId=2007240",
+      "https://knowledge.broadcom.com/external/article/315390"
+    ]
+  },
+  {
+    "Number": "7.12",
+    "Title": "Virtual machines must remove unnecessary USB/XHCI devices",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 239,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vm_admin.doc/GUID-7FED3B17-E2E9-4360-AAC6-B70F9A9AEB84.html"
+    ]
+  },
+  {
+    "Number": "7.13",
+    "Title": "Virtual machines must remove unnecessary serial port devices",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 241,
+    "References": []
+  },
+  {
+    "Number": "7.14",
+    "Title": "Virtual machines must remove unnecessary parallel port devices",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 243,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-600D24C8-0F77-4D96-B273-A30F256B29D4.html",
+      "https://blogs.vmware.com/PowerCLI/2012/05/working-with-vm-devices-in-powercli.html"
+    ]
+  },
+  {
+    "Number": "7.15",
+    "Title": "Virtual machines must remove unnecessary CD/DVD devices",
+    "Assessment": "Automated",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 245,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-600D24C8-0F77-4D96-B273-A30F256B29D4.html"
+    ]
+  },
+  {
+    "Number": "7.16",
+    "Title": "Virtual machines must remove unnecessary floppy devices",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 247,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-600D24C8-0F77-4D96-B273-A30F256B29D4.html"
+    ]
+  },
+  {
+    "Number": "7.17",
+    "Title": "Virtual machines must deactivate console drag and drop operations",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 249,
+    "References": []
+  },
+  {
+    "Number": "7.18",
+    "Title": "Virtual machines must deactivate console copy operations",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 251,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-367D02C1-B71F-4AC3-AA05-85033136A667.html",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-52188148-C579-4F6A-8335-CFBCE0DD2167.html"
+    ]
+  },
+  {
+    "Number": "7.19",
+    "Title": "Virtual machines must deactivate console paste operations",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 253,
+    "References": [
+      "https://docs.vmware.com/en/VMware-Tools/10.3.0/com.vmware.vsphere.vmwaretools.doc/GUID-685722FA-9009-439C-9142-18A9E7C592EA.html?hWord=N4IghgNiBcIMoFMDGBXATgSwC4E8AEAwgPYB2AzhgCYJphYall4BmRahpzGA5uhidzwA1ALIB3MGgR4AKkSIQyIAL5A",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-367D02C1-B71F-4AC3-AA05-85033136A667.html"
+    ]
+  },
+  {
+    "Number": "7.20",
+    "Title": "Virtual machines must limit access through the \"dvfilter\" network API",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 255,
+    "References": [
+      "http://kb.vmware.com/kb/1714",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-CD0783C9-1734-4B9A-B821-ED17A77B0206.html"
+    ]
+  },
+  {
+    "Number": "7.21",
+    "Title": "Virtual machines must deactivate virtual disk shrinking operations",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 258,
+    "References": [
+      "https://docs.vmware.com/en/VMware-Tools/10.3.0/com.vmware.vsphere.vmwaretools.doc/GUID-685722FA-9009-439C-9142-18A9E7C592EA.html?hWord=N4IghgNiBcIMoFMDGBXATgSwC4E8AEAwgPYB2AzhgCYJphYall4BmRahpzGA5uhidzwA1ALIB3MGgR4AKkSIQyIAL5A",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-9610FE65-3A78-4982-8C28-5B34FEB264B6.html"
+    ]
+  },
+  {
+    "Number": "7.22",
+    "Title": "Virtual machines must deactivate virtual disk wiping operations",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 260,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-9610FE65-3A78-4982-8C28-5B34FEB264B6.html",
+      "https://docs.vmware.com/en/VMware-Tools/10.3.0/com.vmware.vsphere.vmwaretools.doc/GUID-685722FA-9009-439C-9142-18A9E7C592EA.html"
+    ]
+  },
+  {
+    "Number": "7.23",
+    "Title": "Virtual machines must restrict sharing of memory pages with other VMs",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 262,
+    "References": [
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/set-advancedsetting"
+    ]
+  },
+  {
+    "Number": "7.24",
+    "Title": "Virtual machines must not be able to obtain host information from the hypervisor",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 264,
+    "References": [
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-2CF880DA-2435-4201-9AFB-A16A11951A2D.html"
+    ]
+  },
+  {
+    "Number": "7.25",
+    "Title": "Virtual machines must enable diagnostic logging",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 266,
+    "References": [
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/set-advancedsetting"
+    ]
+  },
+  {
+    "Number": "7.26",
+    "Title": "Virtual machines must limit the number of retained diagnostic logs",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 268,
+    "References": []
+  },
+  {
+    "Number": "7.27",
+    "Title": "Virtual machines must limit the size of diagnostic logs",
+    "Assessment": "Automated",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 270,
+    "References": [
+      "http://kb.vmware.com/kb/8182749",
+      "https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.monitoring.doc/GUID-2DD66869-52C7-42C5-8F5B-145EBD26BBA1.html"
+    ]
+  },
+  {
+    "Number": "7.28",
+    "Title": "Virtual machines must limit informational messages from the virtual machine to the VMX file",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 272,
+    "References": [
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/get-advancedsetting/",
+      "https://developer.broadcom.com/powercli/latest/vmware.vimautomation.core/commands/set-advancedsetting"
+    ]
+  },
+  {
+    "Number": "7.29",
+    "Title": "Virtual machines should have virtual machine hardware version 19 or newer",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 274,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/315390",
+      "https://knowledge.broadcom.com/external/article?legacyId=2007240"
+    ]
+  },
+  {
+    "Number": "8.1",
+    "Title": "VMware Tools must be a version that has not reached End of General Support status",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 277,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/415766",
+      "https://knowledge.broadcom.com/external/article/392913"
+    ]
+  },
+  {
+    "Number": "8.2",
+    "Title": "VMware Tools must have all software updates installed",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 279,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/392913",
+      "https://knowledge.broadcom.com/external/article/415766"
+    ]
+  },
+  {
+    "Number": "8.3",
+    "Title": "VMware Tools should configure automatic upgrades as appropriate for the environment",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 281,
+    "References": [
+      "https://knowledge.broadcom.com/external/article/392913",
+      "https://knowledge.broadcom.com/external/article/413891"
+    ]
+  },
+  {
+    "Number": "8.4",
+    "Title": "VMware Tools on deployed virtual machines must prevent being recustomized",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 283,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf"
+    ]
+  },
+  {
+    "Number": "8.5",
+    "Title": "VMware Tools must limit the automatic addition of features",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 285,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf",
+      "https://knowledge.broadcom.com/external/article/413891"
+    ]
+  },
+  {
+    "Number": "8.6",
+    "Title": "VMware Tools must limit the automatic removal of features",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 287,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf"
+    ]
+  },
+  {
+    "Number": "8.7",
+    "Title": "VMware Tools must deactivate GlobalConf unless required",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 289,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf"
+    ]
+  },
+  {
+    "Number": "8.8",
+    "Title": "VMware Tools must deactivate ContainerInfo unless required",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 291,
+    "References": []
+  },
+  {
+    "Number": "8.9",
+    "Title": "VMware Tools must deactivate Appinfo information gathering unless required",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 293,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf"
+    ]
+  },
+  {
+    "Number": "8.10",
+    "Title": "VMware Tools must deactivate Guest Store Upgrade operations unless required",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 295,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf"
+    ]
+  },
+  {
+    "Number": "8.11",
+    "Title": "VMware Tools must deactivate Service Discovery unless required",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 297,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf"
+    ]
+  },
+  {
+    "Number": "8.12",
+    "Title": "VMware Tools must limit the use of MSI transforms when reconfiguring VMware Tools",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 299,
+    "References": []
+  },
+  {
+    "Number": "8.13",
+    "Title": "VMware Tools must enable VMware Tools logging",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 301,
+    "References": []
+  },
+  {
+    "Number": "8.14",
+    "Title": "VMware Tools must send VMware Tools logs to the system log service",
+    "Assessment": "Manual",
+    "Level": 1,
+    "Profile": [
+      "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+    ],
+    "Page": 302,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf"
+    ]
+  },
+  {
+    "Number": "8.15",
+    "Title": "VMware Tools must deactivate Guest Operations unless required",
+    "Assessment": "Manual",
+    "Level": 2,
+    "Profile": [
+      "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+    ],
+    "Page": 304,
+    "References": [
+      "https://github.com/vmware/open-vm-tools/blob/master/open-vm-tools/tools.conf"
+    ]
+  }
+]

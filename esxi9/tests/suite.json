@@ -1,0 +1,10 @@
+{
+  "Id": "CISESXI9.Benchmark",
+  "Name": "CIS VMware ESXi 9.0 Benchmark v1.0.0",
+  "Frameworks": [
+    {
+      "Key": "cis-vmware-esxi-9",
+      "Version": "1.0.0"
+    }
+  ]
+}

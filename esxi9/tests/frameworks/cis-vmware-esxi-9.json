@@ -1,0 +1,1348 @@
+{
+  "Framework": "cis-vmware-esxi-9",
+  "Name": "CIS VMware ESXi 9.0 Benchmark",
+  "Version": "1.0.0",
+  "Url": "https://www.cisecurity.org/benchmark/vmware",
+  "Requirements": [
+    {
+      "Id": "1.1",
+      "Title": "Host hardware must have auditable, authentic, and up to date system & device firmware",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.2",
+      "Title": "Host hardware must enable UEFI Secure Boot",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.3",
+      "Title": "Host hardware must enable Intel TXT, if available",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.4",
+      "Title": "Host hardware must enable and configure a TPM 2.0",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.5",
+      "Title": "Host integrated hardware management controller must be secure",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.6",
+      "Title": "Host integrated hardware management controller must enable time synchronization",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.7",
+      "Title": "Host integrated hardware management controller must enable remote logging of events",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.8",
+      "Title": "Host integrated hardware management controller must secure authentication",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.9",
+      "Title": "Host hardware must enable AMD SEV-ES, if available",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.10",
+      "Title": "Host hardware must enable Intel SGX, if available",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.11",
+      "Title": "Host hardware must secure unused external hardware ports",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "1.12",
+      "Title": "Host integrated hardware management controller must deactivate internal networking",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "1 Hardware"
+    },
+    {
+      "Id": "2.1",
+      "Title": "Host must run software that has not reached End of General Support status",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.2",
+      "Title": "Host must have all software updates installed",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.3",
+      "Title": "Host must enable Secure Boot enforcement",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.4",
+      "Title": "Host image profile acceptance level must be PartnerSupported or higher",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.5",
+      "Title": "Host must only run binaries delivered via signed VIB",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.6",
+      "Title": "Host must have reliable time synchronization sources",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.7",
+      "Title": "Host must have time synchronization services enabled and running",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.8",
+      "Title": "Host must require TPM-based configuration encryption",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.9",
+      "Title": "Host must not suppress warnings about unmitigated hyperthreading vulnerabilities",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.10",
+      "Title": "Host must restrict inter-VM transparent page sharing",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.11",
+      "Title": "Host must use sufficient entropy for cryptographic operations",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "2.12",
+      "Title": "Host must enable volatile key destruction",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "2 Base"
+    },
+    {
+      "Id": "3.1",
+      "Title": "Host should deactivate SSH",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.2",
+      "Title": "Host must deactivate the ESXi shell",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.3",
+      "Title": "Host must deactivate the ESXi Managed Object Browser (MOB)",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.4",
+      "Title": "Host must deactivate SLP",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.5",
+      "Title": "Host must deactivate CIM",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.6",
+      "Title": "Host should deactivate SNMP",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.7",
+      "Title": "Host must automatically terminate idle DCUI sessions",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.8",
+      "Title": "Host must automatically terminate idle shells",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.9",
+      "Title": "Host must automatically deactivate shell services",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.10",
+      "Title": "Host must not suppress warnings that the shell is enabled",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.11",
+      "Title": "Host must enforce password complexity",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.12",
+      "Title": "Host must lock an account after a specified number of failed login attempts",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.13",
+      "Title": "Host must unlock accounts after a specified timeout period",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.14",
+      "Title": "Host must configure the password history setting to restrict the reuse of passwords",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.15",
+      "Title": "Host must be configured with an appropriate maximum password age",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.16",
+      "Title": "Host must configure a session timeout for the API",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.17",
+      "Title": "Host must automatically terminate idle host client sessions",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.18",
+      "Title": "Host must have an accurate DCUI.Access list",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.19",
+      "Title": "Host must have an accurate Exception Users list",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.20",
+      "Title": "Host must enable lockdown mode",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.21",
+      "Title": "Host should enable strict lockdown mode",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Automated",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.22",
+      "Title": "Host must deny shell access for the dcui account",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.23",
+      "Title": "Host must deny shell access for the vpxuser account",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.24",
+      "Title": "Host must display a login banner for the DCUI and Host Client",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.25",
+      "Title": "Host must display a login banner for SSH connections",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "3.26",
+      "Title": "Host must enable the highest version of TLS supported",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "3 Management"
+    },
+    {
+      "Id": "4.1",
+      "Title": "Host must configure a persistent log location for all locally stored system logs",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.2",
+      "Title": "Host must transmit system logs to a remote log collector",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.3",
+      "Title": "Host must log sufficient information for events",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.4",
+      "Title": "Host must set the logging informational level to info",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.5",
+      "Title": "Host must deactivate log filtering",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.6",
+      "Title": "Host must enable audit record logging",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.7",
+      "Title": "Host must configure a persistent log location for all locally stored audit records",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.8",
+      "Title": "Host must store one week of audit records",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.9",
+      "Title": "Host must transmit audit records to a remote log collector",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.10",
+      "Title": "Host must verify certificates for TLS remote logging endpoints",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "4.11",
+      "Title": "Host must use strict x509 verification for TLS-enabled remote logging endpoints",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "4 Logging"
+    },
+    {
+      "Id": "5.1",
+      "Title": "Host firewall must only allow traffic from authorized networks",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.2",
+      "Title": "Host must block network traffic by default",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.3",
+      "Title": "Host must restrict use of the dvFilter network API",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.4",
+      "Title": "Host must filter Bridge Protocol Data Unit (BPDU) packets",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.5",
+      "Title": "Host should deactivate virtual hardware management network interfaces",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.6",
+      "Title": "Host should reject forged transmits on standard virtual switches and port groups",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.7",
+      "Title": "Host should reject MAC address changes on standard virtual switches and port groups",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.8",
+      "Title": "Host should reject promiscuous mode requests on standard virtual switches and port groups",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.9",
+      "Title": "Host must restrict access to a default or native VLAN on standard virtual switches",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.10",
+      "Title": "Host must restrict the use of Virtual Guest Tagging (VGT) on standard virtual switches",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "5.11",
+      "Title": "Host must isolate management communications",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "5 Network"
+    },
+    {
+      "Id": "6.1.1",
+      "Title": "Host CIM services, if enabled, must limit access",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.1 CIM"
+    },
+    {
+      "Id": "6.2.1",
+      "Title": "Host must isolate storage communications",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.2 Core Storage"
+    },
+    {
+      "Id": "6.2.2",
+      "Title": "Host must ensure all datastores have unique names",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.2 Core Storage"
+    },
+    {
+      "Id": "6.3.1",
+      "Title": "Host iSCSI client, if enabled, must employ bidirectional/mutual CHAP authentication",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "6.3 iSCSI"
+    },
+    {
+      "Id": "6.3.2",
+      "Title": "Host iSCSI client, if enabled, must employ unique CHAP authentication secrets",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.3 iSCSI"
+    },
+    {
+      "Id": "6.4.1",
+      "Title": "Host SNMP services, if enabled, must limit access",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.4 SNMP"
+    },
+    {
+      "Id": "6.5.1",
+      "Title": "Host SSH daemon, if enabled, must use FIPS 140-2/140-3 validated ciphers",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.2",
+      "Title": "Host SSH daemon, if enabled, must use FIPS 140-2/140-3 validated cryptographic modules",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.3",
+      "Title": "Host SSH daemon, if enabled, must not allow use of gateway ports",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.4",
+      "Title": "Host SSH daemon, if enabled, must not allow host-based authentication",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.5",
+      "Title": "Host SSH daemon, if enabled, must set a timeout count on idle sessions",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.6",
+      "Title": "Host SSH daemon, if enabled, must set a timeout interval on idle sessions",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.7",
+      "Title": "Host SSH daemon, if enabled, must display the system login banner before granting access",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.8",
+      "Title": "Host SSH daemon, if enabled, must ignore .rhosts files",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.9",
+      "Title": "Host SSH daemon, if enabled, must disable stream local forwarding",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.10",
+      "Title": "Host SSH daemon, if enabled, must disable TCP forwarding",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.11",
+      "Title": "Host SSH daemon, if enabled, must not permit tunnels",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "6.5.12",
+      "Title": "Host SSH daemon, if enabled, must not permit user environment settings",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "6.5 SSH"
+    },
+    {
+      "Id": "7.1",
+      "Title": "Virtual machines must enable Secure Boot",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.2",
+      "Title": "Virtual machines must require encryption for vMotion",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.3",
+      "Title": "Virtual machines must require encryption for Fault Tolerance",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.4",
+      "Title": "Virtual machines should deactivate 3D graphics features when not required",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.5",
+      "Title": "Virtual machines must be configured to lock when the last console connection is closed",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.6",
+      "Title": "Virtual machines must limit console sharing.",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.7",
+      "Title": "Virtual machines must limit PCI/PCIe device passthrough functionality",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.8",
+      "Title": "Ensure unauthorized modification and disconnection of devices is disabled",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.9",
+      "Title": "Virtual machines must prevent unauthorized connection of devices",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.10",
+      "Title": "Virtual machines must remove unnecessary audio devices",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.11",
+      "Title": "Virtual machines must remove unnecessary AHCI devices",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.12",
+      "Title": "Virtual machines must remove unnecessary USB/XHCI devices",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.13",
+      "Title": "Virtual machines must remove unnecessary serial port devices",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.14",
+      "Title": "Virtual machines must remove unnecessary parallel port devices",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.15",
+      "Title": "Virtual machines must remove unnecessary CD/DVD devices",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.16",
+      "Title": "Virtual machines must remove unnecessary floppy devices",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.17",
+      "Title": "Virtual machines must deactivate console drag and drop operations",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.18",
+      "Title": "Virtual machines must deactivate console copy operations",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.19",
+      "Title": "Virtual machines must deactivate console paste operations",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.20",
+      "Title": "Virtual machines must limit access through the \"dvfilter\" network API",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.21",
+      "Title": "Virtual machines must deactivate virtual disk shrinking operations",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.22",
+      "Title": "Virtual machines must deactivate virtual disk wiping operations",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.23",
+      "Title": "Virtual machines must restrict sharing of memory pages with other VMs",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.24",
+      "Title": "Virtual machines must not be able to obtain host information from the hypervisor",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.25",
+      "Title": "Virtual machines must enable diagnostic logging",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.26",
+      "Title": "Virtual machines must limit the number of retained diagnostic logs",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.27",
+      "Title": "Virtual machines must limit the size of diagnostic logs",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Automated",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.28",
+      "Title": "Virtual machines must limit informational messages from the virtual machine to the VMX file",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "7.29",
+      "Title": "Virtual machines should have virtual machine hardware version 19 or newer",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "7 Virtual Machine"
+    },
+    {
+      "Id": "8.1",
+      "Title": "VMware Tools must be a version that has not reached End of General Support status",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.2",
+      "Title": "VMware Tools must have all software updates installed",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.3",
+      "Title": "VMware Tools should configure automatic upgrades as appropriate for the environment",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.4",
+      "Title": "VMware Tools on deployed virtual machines must prevent being recustomized",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.5",
+      "Title": "VMware Tools must limit the automatic addition of features",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.6",
+      "Title": "VMware Tools must limit the automatic removal of features",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.7",
+      "Title": "VMware Tools must deactivate GlobalConf unless required",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.8",
+      "Title": "VMware Tools must deactivate ContainerInfo unless required",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.9",
+      "Title": "VMware Tools must deactivate Appinfo information gathering unless required",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.10",
+      "Title": "VMware Tools must deactivate Guest Store Upgrade operations unless required",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.11",
+      "Title": "VMware Tools must deactivate Service Discovery unless required",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.12",
+      "Title": "VMware Tools must limit the use of MSI transforms when reconfiguring VMware Tools",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.13",
+      "Title": "VMware Tools must enable VMware Tools logging",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.14",
+      "Title": "VMware Tools must send VMware Tools logs to the system log service",
+      "Level": "L1",
+      "Profile": [
+        "Level 1 (L1) - Corporate/Enterprise Environment (general use)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    },
+    {
+      "Id": "8.15",
+      "Title": "VMware Tools must deactivate Guest Operations unless required",
+      "Level": "L2",
+      "Profile": [
+        "Level 2 (L2) - High Security/Sensitive Data Environment (limited functionality)"
+      ],
+      "Assessment": "Manual",
+      "Section": "8 VMware Tools"
+    }
+  ]
+}

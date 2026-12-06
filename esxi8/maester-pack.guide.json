@@ -1,0 +1,106 @@
+{
+  "$schema": "https://maester.dev/schemas/maester-pack-guide-1.0.json",
+  "Summary": "Checks VMware ESXi 8.0 hosts and their virtual machines against the 134 recommendations of the CIS VMware ESXi 8.0 Benchmark v1.4.0: 103 automatically through PowerCLI, 31 as guided manual reviews. Read-only.",
+  "Prerequisites": [
+    {
+      "Text": "Install VMware PowerCLI once (VCF.PowerCLI, or VMware.PowerCLI 13.x).",
+      "Command": "Install-Module VCF.PowerCLI -Scope CurrentUser"
+    },
+    {
+      "Text": "PowerShell 7.4 or later."
+    },
+    {
+      "Text": "An account on vCenter Server or the ESXi host with the built-in Read-only role. 16 tests (tagged Extended) also need Global.Settings, or the Administrator role for 3.22 and 3.23."
+    }
+  ],
+  "Connect": {
+    "Steps": [
+      {
+        "Text": "Save the credential once; Windows encrypts it for your user.",
+        "Command": "Get-Credential auditor@vsphere.local | Export-Clixml \"$env:USERPROFILE\\.vcenter.cred.xml\""
+      },
+      {
+        "Text": "Connect to vCenter Server (or a standalone host).",
+        "Command": "Connect-Maester -Service CISESXI8.vSphere -ServiceSetting @{ Server = 'vcenter.contoso.local'; CredentialPath = \"$env:USERPROFILE\\.vcenter.cred.xml\" }"
+      }
+    ],
+    "Notes": [
+      "A PowerCLI session opened with Connect-VIServer before Maester runs is reused.",
+      "Add SkipCertificateCheck = $true to -ServiceSetting for a lab with a self-signed certificate.",
+      "Without CredentialPath, set User and the password in $env:MAESTER_CISESXI8_VSPHERE_PASSWORD, or let PowerCLI ask."
+    ],
+    "More": "https://github.com/mynster9361/maester-pack-vmware/tree/main/esxi8#install-and-run"
+  },
+  "Run": {
+    "Commands": [
+      {
+        "Text": "Only this pack",
+        "Command": "Invoke-Maester -Pack CISESXI8 -SkipBuiltIn"
+      },
+      {
+        "Text": "With a read-only account, leave out the tests that need more",
+        "Command": "Invoke-Maester -Pack CISESXI8 -SkipBuiltIn -ExcludeTag Extended"
+      },
+      {
+        "Text": "Level 1 only",
+        "Command": "Invoke-Maester -Pack CISESXI8 -SkipBuiltIn -Tag L1"
+      }
+    ],
+    "Options": [
+      {
+        "Name": "CISESXI8.HostFilter",
+        "Default": "*",
+        "Text": "Names of the ESXi hosts to check, with wildcards."
+      },
+      {
+        "Name": "CISESXI8.VmFilter",
+        "Default": "*",
+        "Text": "Names of the virtual machines to check, with wildcards."
+      },
+      {
+        "Name": "CISESXI8.NtpServers",
+        "Default": "empty",
+        "Text": "Approved NTP servers (2.6)."
+      },
+      {
+        "Name": "CISESXI8.SyslogHosts",
+        "Default": "empty",
+        "Text": "Approved remote log collectors (4.2)."
+      },
+      {
+        "Name": "CISESXI8.DcuiAccess",
+        "Default": "root",
+        "Text": "Users allowed in DCUI.Access (3.18)."
+      },
+      {
+        "Name": "CISESXI8.ExceptionUsers",
+        "Default": "empty",
+        "Text": "Approved lockdown mode exception users (3.19)."
+      },
+      {
+        "Name": "CISESXI8.MinimumBuild",
+        "Default": "0",
+        "Text": "Lowest ESXi build of your patch baseline (2.2)."
+      }
+    ],
+    "More": "https://github.com/mynster9361/maester-pack-vmware/tree/main/esxi8#settings"
+  },
+  "AppOnly": {
+    "Supported": false,
+    "Text": "The pack signs in to vCenter Server or the ESXi host with a vSphere account, not to Microsoft Graph."
+  },
+  "Links": [
+    {
+      "Text": "The CIS VMware ESXi 8.0 Benchmark v1.4.0 at CIS",
+      "Url": "https://www.cisecurity.org/benchmark/vmware"
+    },
+    {
+      "Text": "Permissions the pack needs",
+      "Url": "https://github.com/mynster9361/maester-pack-vmware/tree/main/esxi8#permissions"
+    }
+  ],
+  "Support": {
+    "Tests": "https://github.com/mynster9361/maester-pack-vmware/issues",
+    "Pack": "https://github.com/mynster9361/maester-pack-vmware/issues"
+  }
+}

@@ -1,0 +1,16 @@
+# CIS benchmark PDFs are licensed by CIS: never publish them
+CIS_VMware_*/
+*.pdf
+
+# The full text extraction of a benchmark (tools/extract_cis.py's optional third argument) is for local reference only
+tools/data/local/
+
+# Python
+__pycache__/
+*.pyc
+
+# Maester output written while you try the packs
+TestResults/
+test-results/
+maester-config.json
+maester-packs.lock.json

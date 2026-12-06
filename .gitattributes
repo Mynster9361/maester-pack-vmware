@@ -1,0 +1,4 @@
+# tools/build_packs.py writes LF line endings on every platform, and the CI check compares its output with the
+# committed packs, so the repository keeps LF everywhere.
+* text=auto eol=lf
+*.png binary
